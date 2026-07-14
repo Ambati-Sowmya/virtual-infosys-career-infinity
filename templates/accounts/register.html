@@ -1,0 +1,148 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Register - CareerInfinity{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/auth.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="split-layout">
+    <!-- Left Info Panel (Same as Login) -->
+    <div class="info-panel">
+        <div>
+            <div class="logo-area">
+                <i class="fa-solid fa-brain"></i>
+                <div>
+                    CareerInfinity
+                    <span class="logo-subtitle">AI POWERED</span>
+                </div>
+            </div>
+            
+            <div class="hero-content">
+                <h1>AI-Powered Career<br>Intelligence<br>Platform</h1>
+                <p>Discover the right career path. Build skills. Get placed. Shape your future with AI.</p>
+            </div>
+        </div>
+
+        <div class="abstract-graphic">
+            <i class="fa-solid fa-network-wired glow-brain"></i>
+            <div class="orbit-icon top"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="orbit-icon left"><i class="fa-solid fa-user-tie"></i></div>
+            <div class="orbit-icon right"><i class="fa-solid fa-briefcase"></i></div>
+        </div>
+
+        <div class="features-bottom">
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-compass"></i></div>
+                <h4>AI Career Guidance</h4>
+                <p>Get AI-powered career recommendations</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <h4>Skill Intelligence</h4>
+                <p>Identify skill gaps and improve faster</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                <h4>Placement Success</h4>
+                <p>Top job recommendations and placement insights</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Form Panel for Registration -->
+    <div class="form-panel">
+        <div class="auth-card wide">
+            <div class="auth-header">
+                <h2>Create an Account</h2>
+                <p>Join CareerInfinity to shape your future</p>
+            </div>
+
+            <form method="POST">
+                {% csrf_token %}
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <div class="input-with-icon">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" name="full_name" placeholder="John Doe" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <div class="input-with-icon">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" name="phone_number" placeholder="+91 98765 43210" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Target Role</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <input type="text" name="target_role" placeholder="e.g. Software Engineer" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Date of Birth</label>
+                        <div class="input-with-icon">
+                            <i class="fa-regular fa-calendar"></i>
+                            <input type="date" name="date_of_birth" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-user-group"></i>
+                            <select name="gender" required>
+                                <option value="" disabled selected>Select Gender</option>
+                                <option value="M">Male</option>
+                                <option value="F">Female</option>
+                                <option value="O">Other</option>
+                                <option value="N">Prefer not to say</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Education</label>
+                    <div class="input-with-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <input type="text" name="education" placeholder="Highest degree / Current college" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Password</label>
+                    <div class="input-with-icon">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" name="password" placeholder="Create a strong password" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary" style="margin-top: 10px;">Register</button>
+            </form>
+
+            <div class="auth-footer" style="margin-top: 25px;">
+                Already have an account? <a href="{% url 'login' %}">Log In</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
