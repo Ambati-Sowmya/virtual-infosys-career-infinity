@@ -1,3 +1,7 @@
+<img width="1918" height="975" alt="Screenshot 2026-07-14 184405" src="https://github.com/user-attachments/assets/9ee64444-6904-400f-bd6a-8d47ab4ed359" />
+<img width="1918" height="968" alt="Screenshot 2026-07-14 184352" src="https://github.com/user-attachments/assets/faf19f97-0769-4936-af47-83a128cc033e" />
+<img width="1495" height="741" alt="Screenshot 2026-07-14 131813" src="https://github.com/user-attachments/assets/60b40e28-125e-4609-8459-10332bc8a295" />
+<img width="1487" height="738" alt="Screenshot 2026-07-14 131751" src="https://github.com/user-attachments/assets/8dbae241-f6e2-4c23-b86c-7a4d1cfc7e9c" />
 # CareerInfinity: AI-Powered Career Intelligence Platform
 
 Welcome to **CareerInfinity**, an advanced, AI-driven career guidance platform built using Django. This repository contains the source code for the platform, which is currently in its active development phase.
